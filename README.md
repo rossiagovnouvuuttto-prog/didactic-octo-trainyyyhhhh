@@ -1,9 +1,5 @@
-# СвойЧат — Android APK
+# NitroGen Mobile Probe v0.3
 
-Android-мессенджер на Kotlin: личные чаты, регистрация по email и экспериментальные голосовые звонки через Firebase и WebRTC.
+Диагностическое приложение для Android ARM64. Оригинальных весов NitroGen, управления играми и NPU-ускорения нет. Две встроенные ONNX-модели являются синтетическими тестами, не игровой нейросетью. Можно выбрать локальную ONNX-модель со статическими FLOAT/INT64 входами и тестовое изображение. Приложение не требует сети и специальных разрешений.
 
-Исходники упакованы в `project-source.tar.xz.b64`; GitHub Actions распаковывает их и собирает debug APK. В Actions → **Build Android APK** → последний запуск → **Artifacts** скачайте `SvoyChat-debug-apk`.
-
-**Важно:** пока в GitHub Actions не добавлен `GOOGLE_SERVICES_JSON_B64` с конфигурацией Firebase, APK показывает экран настройки, реальные чаты и звонки не работают. Для готового онлайн-сервиса также включите Firebase Authentication, Firestore и установите правила из `firestore.rules`. Звонки требуют активного приложения и могут не работать без TURN-сервера.
-
-Для подробных инструкций скачайте архив исходников и прочитайте включённый README.
+Сборка: GitHub Actions → Build diagnostic Android APK → Artifacts → NitroGen-Mobile-Probe-debug. APK подписан стандартным отладочным ключом сборки.
